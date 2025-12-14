@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Capital Gains": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
